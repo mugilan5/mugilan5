@@ -1,4 +1,4 @@
-<img src="./assets/mugilan-profile.png" width="100%" alt="Mugilan. Founder of Holocult, engineer and builder working in full-stack engineering, AI and cybersecurity. Projects include BizSaathi and Carbon Credit Platform. First prize at FOUNDATHON 3.0 and national hackathon top 20.">
+<img src="./assets/profile-text.png" width="100%" alt="Mugilan. Founder of Holocult, engineer and builder working in full-stack engineering, AI and cybersecurity. Projects include BizSaathi and Carbon Credit Platform. First prize at FOUNDATHON 3.0 and national hackathon top 20.">
 
 <p align="center">
   <a href="https://mugilan.site">Portfolio</a> ·
